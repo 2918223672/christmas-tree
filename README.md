@@ -19,7 +19,12 @@ allow camera access. In-app browsers may block WebGL or camera permissions.
 - `S`: scatter particles
 - Fist: assemble tree
 - Open palm: scatter particles
-- Pinch fingers: focus a photo
+- Pinch fingers: focus a photo after uploading
+- Victory sign: next photo
+- Pointing index finger: previous photo
+- Thumb up/down: zoom in/out
+- I-Love-You sign: reset the scene
+- Camera button: switch between front and rear cameras
 
 ## Customize
 
@@ -33,5 +38,9 @@ window.CHRISTMAS_CONFIG = {
 };
 ```
 
-The page is based on MIT-licensed Three.js and the MIT-licensed project
-`Timo8848/gesture-Christmas_tree-3d_with_photo`.
+## References
+
+The page uses MIT-licensed Three.js and is based on the MIT-licensed project
+`Timo8848/gesture-Christmas_tree-3d_with_photo`. Gesture stabilization and
+classification were informed by `sanderdesnaijer/map-gesture-controls`, while
+the layered snow motion was informed by `SahilK-027/Elemental-Serenity`.
